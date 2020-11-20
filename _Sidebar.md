@@ -1,4 +1,4 @@
-![](https://github.com/ebarretodev/I2T_IIOT/issues/2#issue-747711040)
+![](https://github.com/ebarretodev/I2T_IIOT/issues/2)
 
 Contents:
 
