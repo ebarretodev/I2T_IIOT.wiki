@@ -33,7 +33,7 @@ if __name__ == '__main__':
     ConTest.PublishMessage('teste', 'hello1')`
 
 
-### Using class
+### Importing classes
 On [main.py](https://github.com/ebarretodev/I2T_IIOT/blob/add-license-1/SourceCode/RaspberryPI/main.py) is possible to understand how to use class
 On line 47 and 48 from code was imported the librarys MQTT_IOTA_STREAM and json to send correct format.
 
