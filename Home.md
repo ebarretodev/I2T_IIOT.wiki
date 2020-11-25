@@ -9,7 +9,7 @@ The data choosen for this presentation was a OEE performance from Machine, about
 
 This data can be used for two purposes:
 1. Store immutably in Tangle
-2. Share this data (with or without cost) for studies, business or even to compare production.
+2. Share this data (with or without charge) for studies, business or even to compare production.
 
 See our Video of demonstration:
 
