@@ -10,4 +10,4 @@ To replicate this example you must undestand:
 4. Undestanding a connection between a PLC and RPI
 5. Must have a knowledge of Python and Kivy framework to generate Interface Screens
 6. Understanding a MQTT protocol and how to use paho-mqtt library from RPI.
-7. Setup a MQTT Gateway Streams on RPI
+7. Setup a MQTT Gateway Streams on RPI 
