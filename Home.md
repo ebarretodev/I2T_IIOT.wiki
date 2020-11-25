@@ -13,4 +13,4 @@ This data can be used for two purposes:
 
 See our Video of demonstration:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/HFRORU1pO3E" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![I2T_IIOT](https://user-images.githubusercontent.com/67025189/100279666-c20fdb00-2f45-11eb-86d0-a075ef89e4dd.png)](https://www.youtube.com/embed/HFRORU1pO3E "I2T_IIOT")
