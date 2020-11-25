@@ -4,5 +4,7 @@ Contents:
 
 1. [Introduction](https://github.com/ebarretodev/I2T_IIOT/wiki)
 2. [OEE explanation](https://github.com/ebarretodev/I2T_IIOT/wiki/OEE-performance-Machine)
-3. [BOM](https://github.com/ebarretodev/I2T_IIOT/wiki/BOM-explanation)
-3. 
+3. [Requirements](https://github.com/ebarretodev/I2T_IIOT/wiki/Requirements)
+4. [BOM](https://github.com/ebarretodev/I2T_IIOT/wiki/BOM-explanation)
+5. [Wiring](https://github.com/ebarretodev/I2T_IIOT/wiki/Wiring)
+6. [Explanation Code](https://github.com/ebarretodev/I2T_IIOT/wiki/Explanation-Code)
