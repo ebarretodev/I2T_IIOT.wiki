@@ -1,4 +1,4 @@
-# Requirements to replicate this project
+### Requirements to replicate this project
 
 You need to undestand that project involves a connection between a PLC on Industry Floor.
 
