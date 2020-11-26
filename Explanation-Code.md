@@ -74,4 +74,4 @@ Only this code was used to setup a connection between RPI and Tangle.
 
 ### Conclusion
 
-Using the [I2T MQTT Gateway](https://github.com/iot2tangle/Streams-mqtt-gateway) was the easily way to connect a PLC or others equipments from Industry Floor to Cloud, on this case Tangle. 
+Using the [I2T MQTT Gateway](https://github.com/iot2tangle/Streams-mqtt-gateway) was the easily way to connect a PLC or others equipments from Industry Floor to Cloud, on this case Tangle itself.
