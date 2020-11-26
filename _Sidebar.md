@@ -8,3 +8,4 @@ Contents:
 4. [BOM](https://github.com/ebarretodev/I2T_IIOT/wiki/BOM-explanation)
 5. [Wiring](https://github.com/ebarretodev/I2T_IIOT/wiki/Wiring)
 6. [Explanation Code](https://github.com/ebarretodev/I2T_IIOT/wiki/Explanation-Code)
+7. [Step-by-step Guide](https://github.com/ebarretodev/I2T_IIOT/wiki/Step-by-step)
