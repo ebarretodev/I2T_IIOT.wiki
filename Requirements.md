@@ -1,8 +1,8 @@
 ### Requirements to replicate this project
 
-You need to undestand that project involves a connection between a PLC on Industry Floor.
+You need to undestand that project involves a connection between a PLC on Industry Floor and Tangle by IOTA Streams using a I2T MQTT Streams Gateway.
 
-To replicate this example you must understand the topics above and to help is some links to follow:
+To replicate this example you must understand the topics above and to help you there are some links to follow:
 
 1. How to setup a Factory IO [tutorial](https://docs.factoryio.com/tutorials/codesys/setting-up-codesys-opc-da/index.html)
 2. How to setup a MX OPC  [tutorial](https://www.youtube.com/watch?v=d1F4y92g6AQ)
