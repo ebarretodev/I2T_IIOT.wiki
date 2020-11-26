@@ -1,4 +1,4 @@
-To make easily to send data was selected a MQTT Gateway for IOTA Streams, here is the explanation code:
+_On this section is the explanation explicit to send data using MQTT Gateway for IOTA Streams._
 
 ### Class to send data
 On folder [bin.mqttconn](https://github.com/ebarretodev/I2T_IIOT/blob/add-license-1/SourceCode/RaspberryPI/bin/mqttconn.py) was create a class to easily performe connections on MQTT.
