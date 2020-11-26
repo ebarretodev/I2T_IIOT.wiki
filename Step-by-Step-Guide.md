@@ -28,6 +28,7 @@ If is your first time follow this steps:
 ***
 ### 6th - Writing file to HIM:
 Open **software GT Designer3**, load the application from file **SourceCode/HIM Sample _ not required/Simple Time Quality Variable.GTX** and write to HIM **GT25**
+
 If is your first time follow this steps:
 1. Open the project on menu _Project>Open_
 2. Set the connection with HIM on menu _Communication>Communication Configuration_ 
