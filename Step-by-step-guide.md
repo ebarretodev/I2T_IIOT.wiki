@@ -103,5 +103,5 @@ Copy the entire folder **SourceCode/RaspberryPI/** to your **/home/pi** director
 
 `python3 main.py`
 ***
-### THE END
+### Enjoy!! The End :)
 
