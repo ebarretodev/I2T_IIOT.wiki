@@ -16,7 +16,7 @@ Open the **MX OPC Server Configuration Tool** after installing and go to menu _F
 1. Before openning the **Factory IO Software**, copy the file on folder **SourceCode/Factory_IO_Scenes/I2T Hackathon v3.factoryio** to folder on PC **C:\Users\ebarreto\Documents\Factory IO\My Scenes**.
 2. Then open the software **Factory IO** and go to _Open>My Scenes>I2T Hackathon v3_.
 3. Click on **Run button**.
-
+***
 ### 5th - Writing PLC and HIM:
 1. Open **software GX Works3**, load the application from file **SourceCode/PLC_Ladder_Logic/LadderLogic.gx3** and write to PLC **FX5**
 2. Open **software GT Designer3**, load the application from file **SourceCode/HIM Sample _ not required/Simple Time Quality Variable.GTX** and write to HIM **GT25**
@@ -35,7 +35,6 @@ A resume to check:
 `sudo apt install cmake`
 
 `sudo apt update`
-
 
 2. Configure a MQTT Broker, on terminal use the following commands: 
 
@@ -88,7 +87,6 @@ For this project was setup the **config.json**:
 
 `cargo run --release`
 
-
 5. Copy the channel:
 After runnig the last command on terminal it will outputted something like this:
 
@@ -96,9 +94,7 @@ After runnig the last command on terminal it will outputted something like this:
 
 `Channel root: "47d504e1a825e142dd899dda81ff787c7cfad3b83977feec3545eaef4315c8a50000000000000000:fd93e57d937910f429cdd211" `
 
-
 Copy this _**Channel root**_ and insert on site [https://explorer.iot2tangle.io/](https://explorer.iot2tangle.io/) to check the data was sended to Tangle.
-
 ***
 ### 7th - Setup of RPI(Part 2 - Terminal Application):
 Copy the entire folder **SourceCode/RaspberryPI/** to your **/home/pi** directory on RPI and run from terminal the following commands:
@@ -106,6 +102,6 @@ Copy the entire folder **SourceCode/RaspberryPI/** to your **/home/pi** director
 `cd /home/pi/RaspberryPI/`
 
 `python3 main.py`
-
+***
 ### THE END
 
