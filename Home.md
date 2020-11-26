@@ -8,11 +8,11 @@ Here is an example for how to collect data from PLC and send to Tangle through I
 The data choosen for this presentation was a OEE performance from Machine, about this is a [link](https://github.com/ebarretodev/I2T_IIOT/wiki/OEE-performance-Machine) to explain about.
 
 This data can be used for two purposes:
-1. Store immutably in Tangle
-2. Share this data in different scenarios, with or without charge, for example:
-2.a. For studies: imagine students that need real data for prove his concepts or test new calculations
-2.b. For business: imagine investors who want to compare where is the best production quality to make his investments
-2.c. For compare production: to improve your own production, a company can compare his quality variables with another companys in same area.
+1. Store immutably in Tangle.
+2. Share this data in different scenarios, with or without charge.
+3. Share data for studies: imagine students that need real data for prove his concepts or test new calculations.
+4. Share data for business: imagine investors who want to compare where is the best production quality to make his investments.
+5. Share data for compare production: to improve your own production, a company can compare his quality variables with another companys in same area.
 
 See our Video of demonstration:
 
