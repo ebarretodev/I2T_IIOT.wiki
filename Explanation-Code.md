@@ -71,3 +71,5 @@ Yet on [main.py](https://github.com/ebarretodev/I2T_IIOT/blob/add-license-1/Sour
             self.TangleConn.PublishMessage('iot2tangle', json.dumps(msg3))`
 
 Only this code was used to setup a connection between RPI and Tangle.
+
+
