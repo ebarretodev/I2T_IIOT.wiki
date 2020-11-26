@@ -17,8 +17,8 @@ Open the **MX OPC Server Configuration Tool** after installing and go to menu _F
 2. Then open the software **Factory IO** and go to _Open>My Scenes>I2T Hackathon v3_.
 3. Click on **Run button**.
 ***
-### 5th - Writing PLC and HIM:
-Open **software GX Works3**, load the application from file **SourceCode/PLC_Ladder_Logic/LadderLogic.gx3** and write to PLC **FX5** 
+### 5th - Writing file to PLC:
+Open **software GX Works3**, load the application from file **SourceCode/PLC_Ladder_Logic/LadderLogic.gx3** and write to PLC **FX5**.
 
 If is your first time follow this steps:
 1. Open the project on menu _Project>Open_
@@ -26,14 +26,13 @@ If is your first time follow this steps:
 3. Write the project on menu _Online>Write to PLC..._
 4. Click on button **Parameter+Program** and then button **Execute**
 ***
-### 6th - Writing PLC and HIM:
+### 6th - Writing file to HIM:
 Open **software GT Designer3**, load the application from file **SourceCode/HIM Sample _ not required/Simple Time Quality Variable.GTX** and write to HIM **GT25**
 If is your first time follow this steps:
 1. Open the project on menu _Project>Open_
-2. Set the connection with PLC on menu _Online>Current Connection Destination..._ 
-3. Write the project on menu _Online>Write to PLC..._
-4. Click on button **Parameter+Program** and then button **Execute**
-***
+2. Set the connection with HIM on menu _Communication>Communication Configuration_ 
+3. Write the project on menu _Communication>Write to GOT..._
+4. Click on button **GOT Write**
 ***
 ### 7th - Setup of RPI(Part 1 - Streams MQTT Gateway):
 First of all we need to setup the Streams MQTT Gateway. For that has a link for usefull setup that is possible to follow ([tutorial here](https://github.com/iot2tangle/Streams-mqtt-gateway)).
