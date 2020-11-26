@@ -18,10 +18,24 @@ Open the **MX OPC Server Configuration Tool** after installing and go to menu _F
 3. Click on **Run button**.
 ***
 ### 5th - Writing PLC and HIM:
-1. Open **software GX Works3**, load the application from file **SourceCode/PLC_Ladder_Logic/LadderLogic.gx3** and write to PLC **FX5**
-2. Open **software GT Designer3**, load the application from file **SourceCode/HIM Sample _ not required/Simple Time Quality Variable.GTX** and write to HIM **GT25**
+Open **software GX Works3**, load the application from file **SourceCode/PLC_Ladder_Logic/LadderLogic.gx3** and write to PLC **FX5** 
+
+If is your first time follow this steps:
+1. Open the project on menu _Project>Open_
+2. Set the connection with PLC on menu _Online>Current Connection Destination..._ 
+3. Write the project on menu _Online>Write to PLC..._
+4. Click on button **Parameter+Program** and then button **Execute**
 ***
-### 6th - Setup of RPI(Part 1 - Streams MQTT Gateway):
+### 6th - Writing PLC and HIM:
+Open **software GT Designer3**, load the application from file **SourceCode/HIM Sample _ not required/Simple Time Quality Variable.GTX** and write to HIM **GT25**
+If is your first time follow this steps:
+1. Open the project on menu _Project>Open_
+2. Set the connection with PLC on menu _Online>Current Connection Destination..._ 
+3. Write the project on menu _Online>Write to PLC..._
+4. Click on button **Parameter+Program** and then button **Execute**
+***
+***
+### 7th - Setup of RPI(Part 1 - Streams MQTT Gateway):
 First of all we need to setup the Streams MQTT Gateway. For that has a link for usefull setup that is possible to follow ([tutorial here](https://github.com/iot2tangle/Streams-mqtt-gateway)).
 A resume to check:
 1. Setup RPI with commands on terminal:
@@ -96,12 +110,13 @@ After runnig the last command on terminal it will outputted something like this:
 
 Copy this _**Channel root**_ and insert on site [https://explorer.iot2tangle.io/](https://explorer.iot2tangle.io/) to check the data was sended to Tangle.
 ***
-### 7th - Setup of RPI(Part 2 - Terminal Application):
+### 8th - Setup of RPI(Part 2 - Terminal Application):
 Copy the entire folder **SourceCode/RaspberryPI/** to your **/home/pi** directory on RPI and run from terminal the following commands:
 
 `cd /home/pi/RaspberryPI/`
 
 `python3 main.py`
 ***
-### Enjoy!! The End :)
+### 9th - Enjoy!! 
+### The End :)
 
