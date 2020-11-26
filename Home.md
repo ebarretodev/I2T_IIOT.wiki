@@ -10,13 +10,9 @@ The data choosen for this presentation was a OEE performance from Machine, about
 This data can be used for two purposes:
 1. Store immutably in Tangle
 2. Share this data in different scenarios, with or without charge, for example:
-
-
-
-***
-a. For studies: imagine students that need real data for prove his concepts or test new calculations
-b. For business: imagine investors who want to compare where is the best production quality to make his investments
-c. For compare production: to improve your own production, a company can compare his quality variables with another companys in same area.
+2.a. For studies: imagine students that need real data for prove his concepts or test new calculations
+2.b. For business: imagine investors who want to compare where is the best production quality to make his investments
+2.c. For compare production: to improve your own production, a company can compare his quality variables with another companys in same area.
 
 See our Video of demonstration:
 
